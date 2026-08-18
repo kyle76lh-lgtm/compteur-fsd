@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compteur FSD France — vies potentielles depuis le 22 juillet 2026</title>
+  <meta name="description" content="Une estimation en direct, sourcée et paramétrable de l’impact théorique du FSD Supervisé en France.">
+  <meta property="og:title" content="Et si le FSD Supervisé avait été autorisé en France ?">
+  <meta property="og:description" content="Le compteur théorique en direct, avec son calcul et ses limites.">
+  <meta property="og:image" content="https://kyle76lh-lgtm.github.io/compteur-fsd/og.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Compteur FSD France">
+  <meta name="twitter:description" content="Combien de vies auraient théoriquement pu être préservées depuis le 22 juillet 2026 ?">
+  <meta name="twitter:image" content="https://kyle76lh-lgtm.github.io/compteur-fsd/og.png">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" id="top">
+      <nav class="topbar" aria-label="Navigation principale">
+        <a class="brand" href="#top"><span class="pulse"></span><span>COMPTEUR FSD · FRANCE</span></a>
+        <button class="share" type="button">Partager sur X ↗</button>
+      </nav>
+      <div class="hero-content">
+        <p class="eyebrow">Depuis le refus annoncé le 22 juillet 2026</p>
+        <h1>Combien de vies auraient pu être préservées&nbsp;?</h1>
+        <div class="counter" id="counter" aria-live="off">0,000000</div>
+        <p class="counter-label">vies potentielles · estimation en temps réel</p>
+        <div class="rate-line"><span class="live-dot"></span><strong id="rate">+0,00008556</strong><span>vie par seconde</span></div>
+        <div class="scenario">
+          <div><p>Scénario affiché</p><strong id="scenario-label">Maximum théorique</strong><span id="scenario-note">Adoption quasi totale · efficacité supposée de 80 %</span></div>
+          <div class="segmented" role="group" aria-label="Choisir une estimation annuelle">
+            <button class="active" data-value="2700" type="button">2 700 / an</button>
+            <button data-value="1500" type="button">1 500 / an</button>
+            <button data-value="500" type="button">500 / an</button>
+          </div>
+        </div>
+        <p class="warning"><span>!</span>Ce compteur illustre une hypothèse contrefactuelle. Il ne mesure pas des décès réellement attribuables à la décision française.</p>
+      </div>
+    </section>
+
+    <section class="method">
+      <div class="section-heading">
+        <p class="eyebrow dark">Le calcul, sans boîte noire</p>
+        <h2>D’où viennent les 2&nbsp;700 vies par an&nbsp;?</h2>
+        <p>L’ordre de grandeur maximal combine la mortalité routière française avec l’efficacité avancée par Tesla pour une adoption généralisée.</p>
+      </div>
+      <div class="equation">
+        <div><b>3&nbsp;432</b><span>décès routiers en France en 2024</span></div><i>×</i>
+        <div><b>80&nbsp;%</b><span>réduction théorique extrapolée</span></div><i>=</i>
+        <div class="result"><b>≈ 2&nbsp;700</b><span>vies / an · arrondi</span></div>
+      </div>
+      <div class="source-grid">
+        <article><span class="number">01</span><h3>La base française</h3><p>L’ONISR recense 3&nbsp;193 personnes tuées en métropole et 3&nbsp;432 avec les outre-mer en 2024. Le scénario maximal utilise ce dernier total.</p><a href="https://www.onisr.securite-routiere.gouv.fr/etat-de-linsecurite-routiere/bilans-annuels-de-la-securite-routiere/bilan-2024-de-la-securite-routiere" target="_blank" rel="noreferrer">Bilan définitif ONISR 2024 ↗</a></article>
+        <article><span class="number">02</span><h3>L’hypothèse Tesla</h3><p>Tesla extrapole qu’une adoption généralisée pourrait éviter environ 80&nbsp;% des morts et collisions liées aux erreurs humaines. En Europe, la marque revendique 5,2× moins de collisions sur 65&nbsp;millions de km.</p><a href="https://www.notateslaapp.com/news/4510/tesla-fsd-safety-stats-from-europe-52x-safer-than-humans" target="_blank" rel="noreferrer">Données européennes rapportées ↗</a></article>
+        <article><span class="number">03</span><h3>Le point de départ</h3><p>Le 22 juillet 2026, Philippe Tabarot a indiqué qu’une autorisation «&nbsp;en l’état&nbsp;» n’était pas possible, estimant les contreparties de sécurité insuffisantes.</p><a href="https://www.aa.com.tr/fr/science-et-technologie/fsd-de-tesla-la-france-refuse-une-autorisation-en-l-%C3%A9tat-/4007101" target="_blank" rel="noreferrer">Compte rendu du 23 juillet 2026 ↗</a></article>
+      </div>
+    </section>
+
+    <section class="limits">
+      <div><p class="eyebrow">Ce que le compteur ne dit pas</p><h2>Une estimation utile seulement si ses limites restent visibles.</h2></div>
+      <div><ul>
+        <li><strong>Données auto-déclarées.</strong> Les statistiques FSD sont publiées par Tesla et ne constituent pas un essai indépendant randomisé.</li>
+        <li><strong>Comparaisons contestées.</strong> Reuters rapporte que des chercheurs jugent certaines comparaisons non équivalentes : gravité des collisions, âge des véhicules, routes et conducteurs.</li>
+        <li><strong>Adoption irréaliste à court terme.</strong> Autoriser une fonction ne signifie pas équiper instantanément tout le parc français.</li>
+        <li><strong>Niveau 2 supervisé.</strong> Le conducteur reste responsable et doit surveiller la route en permanence.</li>
+      </ul><a class="reuters" href="https://www.investing.com/news/stock-market-news/exclusivetesla-presented-misleading-full-selfdriving-safety-data-to-european-regulators-4741367" target="_blank" rel="noreferrer">Lire l’enquête Reuters sur les limites des données ↗</a></div>
+    </section>
+    <footer><p>Un compteur citoyen, transparent et paramétrable.</p><button class="share" type="button">Partager ce compteur sur X ↗</button><span>Mise à jour locale en continu · aucune donnée personnelle collectée</span></footer>
+  </main>
+</body>
+</html>
