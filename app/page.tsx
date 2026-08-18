@@ -50,7 +50,7 @@ export default function Home() {
         <nav className="topbar" aria-label="Navigation principale">
           <a className="brand" href="#top" aria-label="Retour en haut">
             <span className="pulse" />
-            <span>COMPTEUR FSD · FRANCE</span>
+            <span>COMPTEUR FSD TESLA · FRANCE</span>
           </a>
           <button className="share-small" onClick={share}>Partager sur X ↗</button>
         </nav>
